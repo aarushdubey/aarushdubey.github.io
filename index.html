@@ -176,7 +176,7 @@
                             <div>
                                 <h3 class="exp-card__role">Open-Source Contributor — Hugging Face &amp; CNCF</h3>
                                 <p class="exp-card__company">
-                                    Transformers (<a href="https://github.com/huggingface/transformers/pull/49957" target="_blank" rel="noopener">PR #49957</a>) &bull; Meshery (<a href="https://github.com/meshery/meshery/pull/22591" target="_blank" rel="noopener">PR #22591</a>, <a href="https://github.com/meshery/meshery/pull/22588" target="_blank" rel="noopener">PR #22588</a>)
+                                    Transformers (<a href="https://github.com/huggingface/transformers/pull/50475" target="_blank" rel="noopener">PR #50475</a>, <a href="https://github.com/huggingface/transformers/pull/50695" target="_blank" rel="noopener">PR #50695</a>) &bull; Meshery (<a href="https://github.com/meshery/meshery/pull/22926" target="_blank" rel="noopener">PR #22926</a>, <a href="https://github.com/meshery/meshery/pull/22973" target="_blank" rel="noopener">PR #22973</a>, <a href="https://github.com/meshery/meshery/pull/22824" target="_blank" rel="noopener">PR #22824</a>)
                                 </p>
                             </div>
                             <div class="exp-card__meta">
@@ -185,8 +185,22 @@
                             </div>
                         </div>
                         <ul class="exp-card__details">
-                            <li><strong>Hugging Face Transformers:</strong> Diagnosed and resolved PIL dimension order inversion in <code>get_image_size</code> directly affecting bounding box normalization in GOT-OCR2 vision-language models; triaged by core maintainer to domain vision leads.</li>
-                            <li><strong>CNCF Meshery:</strong> Engineered database error propagation and JSON parsing in Go server backend (<code>GetMesheryK8sContexts</code>) preventing silent K8s context discovery failures; standardized CLI HTTP timeout policies with 100% CI pass rate.</li>
+                            <li>
+                                <span class="pr-badge pr-badge--merged">Merged 🎉</span>
+                                <strong>Hugging Face Transformers (<a href="https://github.com/huggingface/transformers/pull/50475" target="_blank" rel="noopener">PR #50475</a>):</strong> Gated LayerDrop stochastic sampling across 55 model architectures (Whisper, BART, OPT, Wav2Vec2), eliminating TorchDynamo dynamic control-flow graph breaks and enabling full-graph JIT compilation with <code>torch.compile(fullgraph=True)</code> during model training (Commit <code>147e66b</code>).
+                            </li>
+                            <li>
+                                <span class="pr-badge pr-badge--merged">Merged 🎉</span>
+                                <strong>CNCF Meshery (<a href="https://github.com/meshery/meshery/pull/22926" target="_blank" rel="noopener">PR #22926</a>):</strong> Engineered database error propagation and HTTP status validation in Go CLI backend (<code>mesheryctl registry publish/update</code>), preventing silent Google Sheets API failures and downstream nil pointer crashes; authored table-driven unit tests with mock HTTP transport (Commit <code>769b144</code>).
+                            </li>
+                            <li>
+                                <span class="pr-badge pr-badge--review">In Review</span>
+                                <strong>Hugging Face Transformers (<a href="https://github.com/huggingface/transformers/pull/50695" target="_blank" rel="noopener">PR #50695</a>):</strong> Diagnosed and resolved target logit scrambling in Universal Speculative Decoding with pruned LM heads (<code>assistant_prune_lm_head=True</code>) by enforcing strict monotonic token-ID ordering; triaged by core maintainer to generation leads with 100% CI pass rate.
+                            </li>
+                            <li>
+                                <span class="pr-badge pr-badge--review">In Review</span>
+                                <strong>CNCF Meshery (<a href="https://github.com/meshery/meshery/pull/22973" target="_blank" rel="noopener">PR #22973</a> &amp; <a href="https://github.com/meshery/meshery/pull/22824" target="_blank" rel="noopener">PR #22824</a>):</strong> Guarded against empty-slice boundary panics in CLI command suggestion algorithms with comprehensive Levenshtein distance boundary tests; resolved context deletion hangs in CLI configuration lifecycle management (approved by maintainer).
+                            </li>
                         </ul>
                     </div>
 
