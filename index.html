@@ -115,7 +115,7 @@
                             production-grade systems that scale. Over the past two years, I've shipped a live e-commerce
                             platform serving 2,000+ monthly users, authored research on Fair Conformal Classification
                             (submitted to AISTATS 2027), contributed to major open-source ecosystems including
-                            <strong>Hugging Face Transformers</strong> and <strong>CNCF Meshery</strong>, and engineered
+                            <strong>PyTorch</strong>, <strong>Hugging Face Transformers</strong>, and <strong>CNCF Meshery</strong>, and engineered
                             post-quantum cloud auditability protocols using lattice cryptography in C and Python.
                         </p>
                         <p>
@@ -174,9 +174,9 @@
                     <div class="exp-card reveal">
                         <div class="exp-card__header">
                             <div>
-                                <h3 class="exp-card__role">Open-Source Contributor — Hugging Face &amp; CNCF</h3>
+                                <h3 class="exp-card__role">Open-Source Contributor — PyTorch, Hugging Face &amp; CNCF</h3>
                                 <p class="exp-card__company">
-                                    Transformers (<a href="https://github.com/huggingface/transformers/pull/50475" target="_blank" rel="noopener">PR #50475</a>, <a href="https://github.com/huggingface/transformers/pull/50695" target="_blank" rel="noopener">PR #50695</a>) &bull; Meshery (<a href="https://github.com/meshery/meshery/pull/22926" target="_blank" rel="noopener">PR #22926</a>, <a href="https://github.com/meshery/meshery/pull/22973" target="_blank" rel="noopener">PR #22973</a>, <a href="https://github.com/meshery/meshery/pull/22824" target="_blank" rel="noopener">PR #22824</a>)
+                                    PyTorch (<a href="https://github.com/pytorch/pytorch/pull/206926" target="_blank" rel="noopener">PR #206926</a>) &bull; Transformers (<a href="https://github.com/huggingface/transformers/pull/50475" target="_blank" rel="noopener">PR #50475</a>) &bull; Meshery (<a href="https://github.com/meshery/meshery/pull/22926" target="_blank" rel="noopener">PR #22926</a>, <a href="https://github.com/meshery/meshery/pull/22973" target="_blank" rel="noopener">PR #22973</a>, <a href="https://github.com/meshery/meshery/pull/22824" target="_blank" rel="noopener">PR #22824</a>)
                                 </p>
                             </div>
                             <div class="exp-card__meta">
@@ -195,7 +195,7 @@
                             </li>
                             <li>
                                 <span class="pr-badge pr-badge--review">In Review</span>
-                                <strong>Hugging Face Transformers (<a href="https://github.com/huggingface/transformers/pull/50695" target="_blank" rel="noopener">PR #50695</a>):</strong> Diagnosed and resolved target logit scrambling in Universal Speculative Decoding with pruned LM heads (<code>assistant_prune_lm_head=True</code>) by enforcing strict monotonic token-ID ordering; triaged by core maintainer to generation leads with 100% CI pass rate.
+                                <strong>PyTorch (<a href="https://github.com/pytorch/pytorch/pull/206926" target="_blank" rel="noopener">PR #206926</a>):</strong> Hardened <code>torch.nn.utils.fuse_conv_bn_weights</code> against silent broadcasting of malformed BatchNorm and bias tensors by enforcing rank and channel-dimension validation with unit regression tests in <code>test/test_nn.py</code>.
                             </li>
                             <li>
                                 <span class="pr-badge pr-badge--review">In Review</span>
