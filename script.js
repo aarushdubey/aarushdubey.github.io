@@ -4,31 +4,12 @@
    =================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-    initHeroPhotoReveal();
     initScrollReveal();
     initNavScrollState();
     initActiveNavTracking();
     initMobileMenu();
     initSmoothScroll();
 });
-
-
-/* ── Hero Photo Load Transition ── */
-function initHeroPhotoReveal() {
-    const photo = document.querySelector('.hero__photo');
-    if (!photo) return;
-
-    const reveal = () => {
-        window.requestAnimationFrame(() => photo.classList.add('is-loaded'));
-    };
-
-    if (photo.complete && photo.naturalWidth > 0) {
-        reveal();
-    } else {
-        photo.addEventListener('load', reveal, { once: true });
-        photo.addEventListener('error', reveal, { once: true });
-    }
-}
 
 
 /* ── Scroll Reveal (IntersectionObserver) ── */
